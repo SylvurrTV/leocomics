@@ -11,7 +11,7 @@ let pg = Number(findGetParameter("pg")); //make "pg" mean the current page numbe
 ////////////////////////
 
 //REALLY IMPORTANT ONES
-const maxpg = 91; //the current number of pages your comic has in total. this DOESNT necessarily mean number of IMAGE FILES as it doesn't count pages split into multiple files.
+const maxpg = 92; //the current number of pages your comic has in total. this DOESNT necessarily mean number of IMAGE FILES as it doesn't count pages split into multiple files.
 //YOU MUST UPDATE THIS NUMBER EVERY TIME YOU ADD A NEW PAGE or else it wont display the most recent page
 
 // COMIC PAGE SETTINGS
@@ -955,6 +955,16 @@ const pgData = [
     imageFiles: 1,
     authorNotes: `
     <p>This has been affecting DeviantArt for years, and I really wish there was some way they could crack down on it more. Ah well... *sigh*<p>
+    `, 
+ },   
+ {
+    pgNum: 92,
+    title: `Art Style Devolution`,
+    date: writeDate(2026, 12, 1),
+    altText: "Art Style Devolution",
+    imageFiles: 1,
+    authorNotes: `
+    <p>Hate when this happens smh<p>
     `, 
  }
 ];
