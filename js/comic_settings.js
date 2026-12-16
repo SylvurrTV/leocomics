@@ -11,7 +11,7 @@ let pg = Number(findGetParameter("pg")); //make "pg" mean the current page numbe
 ////////////////////////
 
 //REALLY IMPORTANT ONES
-const maxpg = 92; //the current number of pages your comic has in total. this DOESNT necessarily mean number of IMAGE FILES as it doesn't count pages split into multiple files.
+const maxpg = 93; //the current number of pages your comic has in total. this DOESNT necessarily mean number of IMAGE FILES as it doesn't count pages split into multiple files.
 //YOU MUST UPDATE THIS NUMBER EVERY TIME YOU ADD A NEW PAGE or else it wont display the most recent page
 
 // COMIC PAGE SETTINGS
@@ -965,6 +965,16 @@ const pgData = [
     imageFiles: 1,
     authorNotes: `
     <p>Hate when this happens smh<p>
+    `, 
+ },   
+ {
+    pgNum: 93,
+    title: `The Weezer Curse`,
+    date: writeDate(2026, 12, 16),
+    altText: "The Weezer Curse",
+    imageFiles: 1,
+    authorNotes: `
+    <p>Also, to the friend who got me into Weezer, why did you pick Raditude as the first choice of Weezer album I listen to lmfao T^T<p>
     `, 
  }
 ];
